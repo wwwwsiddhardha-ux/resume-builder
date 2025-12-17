@@ -1,0 +1,42 @@
+/* Component styles for glass UI */
+
+.header { color: #fff; }
+
+.footer { color: rgba(255,255,255,0.6); }
+
+.dashboard { padding: 20px; }
+
+.resume-editor {
+    margin: 20px 0;
+}
+
+/* panels inside pages */
+.glass-panel { padding: 28px; }
+
+.card-title { font-weight: 600; color: #fff; margin-bottom: 8px; }
+
+.muted { color: rgba(255,255,255,0.65); }
+
+.cta-row { display:flex; gap:12px; align-items:center; }
+
+.button.secondary {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.08);
+  color: #fff;
+  box-shadow: none;
+}
+
+.form-row { display:flex; gap:12px; align-items:center; }
+
+.task-list { list-style:none; padding:0; margin:0; }
+
+.task-item { padding:12px; border-bottom: 1px solid rgba(255,255,255,0.02); color: rgba(255,255,255,0.9); }
+
+.task-item.completed { text-decoration: line-through; color: rgba(255,255,255,0.45); }
+
+.hero { display:flex; gap:24px; align-items:flex-start; }
+
+.hero .lead { max-width: 560px; }
+
+/* small utility */
+.rounded-lg { border-radius: 14px; }
